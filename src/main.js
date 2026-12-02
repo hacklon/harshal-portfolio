@@ -7,21 +7,10 @@ const titleStage = document.getElementById('hero-title-stage');
 
 function triggerBikeReveal() {
   if (!titleStage) return;
-  titleStage.classList.remove('is-animating', 'is-revealed');
-  // Force reflow so re-triggering replays cleanly
+  titleStage.classList.add('is-restarting');
   void titleStage.offsetWidth;
-  titleStage.classList.add('is-animating');
-
-  window.clearTimeout(titleStage._revealTimer);
-  titleStage._revealTimer = window.setTimeout(() => {
-    titleStage.classList.remove('is-animating');
-    titleStage.classList.add('is-revealed');
-  }, 1480);
+  titleStage.classList.remove('is-restarting');
 }
-
-window.addEventListener('DOMContentLoaded', () => {
-  window.setTimeout(triggerBikeReveal, 180);
-});
 
 if (titleStage) {
   titleStage.addEventListener('click', triggerBikeReveal);

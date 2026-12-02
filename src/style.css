@@ -257,7 +257,8 @@ button {
 }
 
 .hero-title-ghost {
-  color: rgba(255, 255, 255, 0.045);
+  color: rgba(255, 255, 255, 0.08);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.12);
   display: block;
 }
 
@@ -266,75 +267,80 @@ button {
   inset: 0;
   color: var(--text-primary);
   clip-path: inset(0 100% 0 0);
-  will-change: clip-path;
+  will-change: clip-path, opacity;
+  animation: revealNameLoop 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
 
-.hero-title-stage.is-animating .hero-title-reveal {
-  animation: revealName 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+.hero-title-stage.is-restarting .hero-title-reveal,
+.hero-title-stage.is-restarting .bike-sweeper {
+  animation: none !important;
 }
 
-.hero-title-stage.is-revealed .hero-title-reveal {
-  clip-path: inset(0 0 0 0);
-}
-
-@keyframes revealName {
+@keyframes revealNameLoop {
   0% {
     clip-path: inset(0 100% 0 0);
+    opacity: 1;
   }
-  100% {
+  28%, 82% {
     clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  92% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+  }
+  93%, 100% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 1;
   }
 }
 
 .bike-sweeper {
   position: absolute;
   top: 52%;
-  left: -12%;
-  width: clamp(90px, 13vw, 175px);
+  left: -10%;
+  width: clamp(105px, 14vw, 195px);
   transform: translate(-50%, -50%);
   pointer-events: none;
   opacity: 0;
-  z-index: 4;
+  z-index: 6;
   will-change: left, transform, opacity;
+  animation: bikePassLoop 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
 
 .bike-svg {
   width: 100%;
   height: auto;
   display: block;
-  filter: drop-shadow(0 0 18px rgba(142, 27, 58, 0.75));
+  filter: drop-shadow(0 0 22px rgba(142, 27, 58, 0.9));
 }
 
 .bike-trail {
   position: absolute;
   top: 56%;
-  right: 82%;
-  width: 240px;
-  height: 3px;
+  right: 78%;
+  width: clamp(140px, 24vw, 320px);
+  height: 3.5px;
   background: linear-gradient(90deg, rgba(142, 27, 58, 0) 0%, var(--accent) 45%, #ffffff 100%);
-  box-shadow: 0 0 16px var(--accent-glow);
+  box-shadow: 0 0 18px var(--accent-glow);
 }
 
-.hero-title-stage.is-animating .bike-sweeper {
-  animation: bikePass 1.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes bikePass {
+@keyframes bikePassLoop {
   0% {
-    left: -10%;
+    left: -8%;
     opacity: 0;
-    transform: translate(-50%, -50%) scale(0.94);
+    transform: translate(-50%, -50%) scale(0.95);
   }
-  12% {
+  4% {
     opacity: 1;
   }
-  85% {
+  25% {
     opacity: 1;
   }
-  100% {
+  30%, 100% {
     left: 112%;
     opacity: 0;
-    transform: translate(-50%, -50%) scale(1.03);
+    transform: translate(-50%, -50%) scale(1.04);
   }
 }
 
