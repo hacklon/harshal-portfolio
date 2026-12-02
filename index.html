@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Harshal Rajkumar Kadam — Rider, Data Engineer, Oracle EPM Consultant, Electronics Builder, and Video Editor. Built on circuits. Driven by data. Fueled by the ride."
+    />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>HARSHAL — Rider, Data Engineer, EPM Consultant &amp; Electronics Builder</title>
+
+    <!-- Google Fonts: Geist & Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..800&family=Geist:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Film grain overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Top scroll progress indicator -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Fixed Frosted Header -->
+    <header class="header" id="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-mark" aria-label="Back to top">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>HARSHAL</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#work" class="nav-link" data-section="work">WORK</a>
+          <a href="#about" class="nav-link" data-section="about">ABOUT</a>
+          <a href="#contact" class="nav-link" data-section="contact">CONTACT</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+          >
+            <source src="/assets/hero-ride.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-vignette"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-kicker mono">
+            <span class="kicker-pulse" aria-hidden="true"></span>
+            <span>PUNE, IN // CIRCUITS · DATA · EPM · MOTION</span>
+          </div>
+
+          <!-- Motorcycle Pass-by Name Reveal -->
+          <div
+            class="hero-title-stage"
+            id="hero-title-stage"
+            title="Click to replay ride reveal"
+            role="button"
+            tabindex="0"
+            aria-label="Harshal — replay motorcycle animation"
+          >
+            <h1 class="hero-title" aria-label="HARSHAL">
+              <span class="hero-title-ghost" aria-hidden="true">HARSHAL</span>
+              <span class="hero-title-reveal" id="hero-title-reveal">
+                HARSHAL<span class="hero-cursor" aria-hidden="true">_</span>
+              </span>
+            </h1>
+
+            <!-- Sweeping motorcycle + light trail -->
+            <div class="bike-sweeper" id="bike-sweeper" aria-hidden="true">
+              <div class="bike-trail"></div>
+              <svg
+                class="bike-svg"
+                viewBox="0 0 180 76"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <!-- Speed lines -->
+                <line x1="2" y1="34" x2="34" y2="34" stroke="#8E1B3A" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+                <line x1="8" y1="44" x2="44" y2="44" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.45" />
+                <line x1="0" y1="54" x2="28" y2="54" stroke="#8E1B3A" stroke-width="1.5" stroke-linecap="round" opacity="0.65" />
+
+                <!-- Rear wheel -->
+                <circle cx="52" cy="54" r="16" stroke="#FFFFFF" stroke-width="3.2" />
+                <circle cx="52" cy="54" r="6" stroke="#8E1B3A" stroke-width="2" />
+                <circle cx="52" cy="54" r="2" fill="#FFFFFF" />
+
+                <!-- Front wheel -->
+                <circle cx="142" cy="54" r="16" stroke="#FFFFFF" stroke-width="3.2" />
+                <circle cx="142" cy="54" r="6" stroke="#8E1B3A" stroke-width="2" />
+                <circle cx="142" cy="54" r="2" fill="#FFFFFF" />
+
+                <!-- Swingarm, frame & exhaust -->
+                <path
+                  d="M52 54 L86 52 L114 32 L130 28 L142 54"
+                  stroke="#FFFFFF"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+                <!-- Burgundy tank & fairing accent -->
+                <path
+                  d="M72 34 L104 26 L132 30 L122 40 L84 42 Z"
+                  fill="#8E1B3A"
+                  stroke="#FFFFFF"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <!-- Tail & seat -->
+                <path
+                  d="M44 33 L74 34 L68 41 L38 38 Z"
+                  fill="#161616"
+                  stroke="#FFFFFF"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <!-- Rider silhouette tucked in -->
+                <path
+                  d="M66 34 C72 20, 86 15, 102 18 L116 26"
+                  stroke="#FFFFFF"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                />
+                <!-- Helmet & visor -->
+                <circle cx="109" cy="14" r="7.5" fill="#000000" stroke="#FFFFFF" stroke-width="2.5" />
+                <path d="M111 12 L116 14 L112 17" stroke="#8E1B3A" stroke-width="2.2" stroke-linecap="round" />
+
+                <!-- Headlight beam -->
+                <polygon points="136,28 178,20 178,42 136,34" fill="url(#headlightBeam)" />
+                <defs>
+                  <linearGradient id="headlightBeam" x1="136" y1="31" x2="178" y2="31" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+                    <stop offset="45%" stop-color="#8E1B3A" stop-opacity="0.35" />
+                    <stop offset="100%" stop-color="#8E1B3A" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <p class="hero-roles">
+            <span>Data Engineer.</span>
+            <span class="role-sep" aria-hidden="true">·</span>
+            <span>Video Editor.</span>
+            <span class="role-sep" aria-hidden="true">·</span>
+            <span>Electronics Builder.</span>
+          </p>
+
+          <p class="hero-tagline">
+            Built on circuits. Driven by data. Fueled by the ride.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">VIEW MY WORK</a>
+            <a href="#contact" class="btn btn-secondary">
+              CONTACT <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee Section -->
+      <section class="marquee-section" aria-label="Core Ethos">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>CREATE</span><span class="marquee-dot">•</span>
+            <span>EDIT</span><span class="marquee-dot">•</span>
+            <span>BUILD</span><span class="marquee-dot">•</span>
+            <span>LEARN</span><span class="marquee-dot">•</span>
+            <span>CREATE</span><span class="marquee-dot">•</span>
+            <span>EDIT</span><span class="marquee-dot">•</span>
+            <span>BUILD</span><span class="marquee-dot">•</span>
+            <span>LEARN</span><span class="marquee-dot">•</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>CREATE</span><span class="marquee-dot">•</span>
+            <span>EDIT</span><span class="marquee-dot">•</span>
+            <span>BUILD</span><span class="marquee-dot">•</span>
+            <span>LEARN</span><span class="marquee-dot">•</span>
+            <span>CREATE</span><span class="marquee-dot">•</span>
+            <span>EDIT</span><span class="marquee-dot">•</span>
+            <span>BUILD</span><span class="marquee-dot">•</span>
+            <span>LEARN</span><span class="marquee-dot">•</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work / Projects Section -->
+      <section id="work" class="work-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow mono">SELECTED PROJECTS // 01—04</span>
+            <h2 class="section-title">WORK</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 01 -->
+            <article class="project-card reveal" data-project="learnloop" tabindex="0" role="button" aria-label="Open Neo4j LearnLoop Agent case study">
+              <div class="project-image-container">
+                <img
+                  src="/assets/learnloop-cover.jpg"
+                  alt="Neo4j LearnLoop Agent — three-layer context graph visualization"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <span class="project-badge mono">CASE STUDY ↗</span>
+              </div>
+              <div class="project-meta">
+                <div class="project-top-row">
+                  <span class="project-category mono">01 / AI &amp; GRAPH DATA</span>
+                  <span class="project-stack mono">NEO4J · OPENAI · ANTHROPIC · PYTHON</span>
+                </div>
+                <h3 class="project-title">Neo4j LearnLoop Agent</h3>
+                <p class="project-desc">
+                  Three-layer Neo4j context-graph AI study buddy combining conversational memory, forgetting-curve scheduling, and reasoning traces.
+                </p>
+                <div class="project-links-row">
+                  <a
+                    href="https://github.com/hacklon/learnloop"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-repo-link mono"
+                  >
+                    GITHUB REPO <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02 -->
+            <article class="project-card reveal" data-project="mumbai" tabindex="0" role="button" aria-label="Open Google Mumbai Air Quality 4th Rank case study">
+              <div class="project-image-container">
+                <img
+                  src="/assets/mumbai-aqi-cover.jpg"
+                  alt="Google Mumbai Air Quality — atmospheric dispersion modeling cover"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <span class="project-badge mono">CASE STUDY ↗</span>
+              </div>
+              <div class="project-meta">
+                <div class="project-top-row">
+                  <span class="project-category mono">02 / DATA &amp; ML</span>
+                  <span class="project-stack mono">LIGHTGBM · CATBOOST · XGBOOST · TENSORFLOW</span>
+                </div>
+                <h3 class="project-title">Google Mumbai Air Quality — 4th Rank</h3>
+                <p class="project-desc">
+                  4th-place Zindi × Google Mumbai forecasting pipeline pairing atmospheric physics features with a Quad-Model ensemble.
+                </p>
+                <div class="project-links-row">
+                  <a
+                    href="https://github.com/hacklon/GMDC-Challenge"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-repo-link mono"
+                  >
+                    GITHUB REPO <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article class="project-card reveal" data-project="typography" tabindex="0" role="button" aria-label="Open Faceless Typography Work case study">
+              <div class="project-image-container">
+                <img
+                  src="/assets/faceless-cover.jpg"
+                  alt="Faceless Typography Work — high-contrast kinetic editing cover"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <span class="project-badge mono">CASE STUDY ↗</span>
+              </div>
+              <div class="project-meta">
+                <div class="project-top-row">
+                  <span class="project-category mono">03 / VIDEO EDITING</span>
+                  <span class="project-stack mono">KINETIC TYPOGRAPHY · PACING · SOUND DESIGN</span>
+                </div>
+                <h3 class="project-title">Faceless Typography Work</h3>
+                <p class="project-desc">
+                  Rhythm-driven kinetic typography and dark editorial faceless edits engineered for visual pacing and viewer retention.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 04 -->
+            <article class="project-card reveal" data-project="kumbhconnect" tabindex="0" role="button" aria-label="Open KumbhConnect AI case study">
+              <div class="project-image-container">
+                <img
+                  src="/assets/kumbhconnect-cover.jpg"
+                  alt="KumbhConnect AI — crowd intelligence and navigation network cover"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <span class="project-badge mono">CASE STUDY ↗</span>
+              </div>
+              <div class="project-meta">
+                <div class="project-top-row">
+                  <span class="project-category mono">04 / AI SYSTEMS</span>
+                  <span class="project-stack mono">COMPUTER VISION · REAL-TIME AI · NAVIGATION</span>
+                </div>
+                <h3 class="project-title">KumbhConnect AI</h3>
+                <p class="project-desc">
+                  AI-powered crowd-intelligence and pilgrim assistance system engineered for real-time navigation and safety at massive scale.
+                </p>
+                <div class="project-links-row">
+                  <a
+                    href="https://github.com/hacklon/kumbhconnect-ai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-repo-link mono"
+                  >
+                    GITHUB REPO <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow mono">THE STORY // ELECTRONICS → EPM → DATA</span>
+          </div>
+          <p class="about-statement reveal">
+            I'm <strong>Harshal</strong>. I build electronic circuits, architect scalable data pipelines, and consult on EPM systems. Beyond the screen, I’m a video editor, photographer, and rider who writes Marathi poetry driven by <span class="about-accent">CRAFT AND MOTION</span>.
+          </p>
+
+          <!-- Three-Pillar Journey Grid -->
+          <div class="disciplines-grid reveal">
+            <div class="discipline-card">
+              <span class="discipline-index mono">01 // DATA ENGINEERING</span>
+              <h3 class="discipline-title">Pipelines &amp; Lakehouses</h3>
+              <p class="discipline-body">
+                4+ yrs building production ETL/ELT in Azure Data Factory, Databricks PySpark (Bronze–Silver–Gold), Delta Lake, ADLS Gen2, Kimball star schemas, and Microsoft Fabric — plus DP-700 &amp; Oracle Data Science certified.
+              </p>
+            </div>
+            <div class="discipline-card">
+              <span class="discipline-index mono">02 // ORACLE EPM</span>
+              <h3 class="discipline-title">Enterprise Planning</h3>
+              <p class="discipline-body">
+                Delivering Oracle Hyperion Planning &amp; Essbase (BSO/ASO) migrations, FDMEE integrations, and Groovy/EPM Automate across enterprise levels.
+              </p>
+            </div>
+            <div class="discipline-card">
+              <span class="discipline-index mono">03 // ELECTRONICS &amp; CRAFT</span>
+              <h3 class="discipline-title">Hardware &amp; Storytelling</h3>
+              <p class="discipline-body">
+                Grounded in a B.Tech ENTC &amp; electronics workbench paired with kinetic video editing, photography, Marathi verse, and open-highway rides.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Currently / Focus Section -->
+      <section id="currently" class="focus-section">
+        <div class="container">
+          <h2 class="section-title reveal">CURRENTLY</h2>
+          <ul class="focus-list">
+            <li class="focus-item reveal" style="--delay: 0.1s">
+              <span class="focus-arrow" aria-hidden="true">→</span>
+              <span>Architecting enterprise data pipelines &amp; Oracle EPM systems</span>
+            </li>
+            <li class="focus-item reveal" style="--delay: 0.2s">
+              <span class="focus-arrow" aria-hidden="true">→</span>
+              <span>Building AI agents &amp; turning ideas into hackathon wins</span>
+            </li>
+            <li class="focus-item reveal" style="--delay: 0.3s">
+              <span class="focus-arrow" aria-hidden="true">→</span>
+              <span>Cutting freelance video edits with rhythm and cinematic intent</span>
+            </li>
+            <li class="focus-item reveal" style="--delay: 0.4s">
+              <span class="focus-arrow" aria-hidden="true">→</span>
+              <span>Prototyping hands-on electronics circuits on the workbench</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <h2 class="contact-headline reveal">LET'S BUILD<br />SOMETHING.</h2>
+
+          <div class="contact-grid reveal">
+            <div class="contact-block">
+              <span class="contact-label mono">EMAIL</span>
+              <div class="email-row">
+                <a href="mailto:kadamharshal@zohomail.in" class="contact-email">
+                  kadamharshal@zohomail.in
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn mono"
+                  id="copy-email-btn"
+                  data-email="kadamharshal@zohomail.in"
+                >
+                  COPY
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label mono">CONNECT</span>
+              <div class="social-links">
+                <a
+                  href="https://linkedin.com/in/harshal-kadam-a9a141170"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link mono"
+                >
+                  LinkedIn <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-left mono">© 2025 HARSHAL KADAM. ALL RIGHTS RESERVED.</span>
+        <span class="footer-right mono">CRAFT &amp; MOTION.</span>
+      </div>
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-panel">
+        <div class="modal-topbar">
+          <span class="modal-category mono" id="modal-category"></span>
+          <button type="button" class="modal-close mono" id="modal-close-btn" aria-label="Close case study">
+            CLOSE ×
+          </button>
+        </div>
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-summary" id="modal-summary"></p>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+          <div class="modal-tags" id="modal-tags"></div>
+          <div class="modal-actions" id="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
